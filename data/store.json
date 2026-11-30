@@ -1,0 +1,2002 @@
+{
+  "settings": {
+    "eventTitle": "Invictus 2.0",
+    "displayTitle": "Invictus 2.0 — Sports Day 2026",
+    "editionYear": 2026,
+    "collegeName": null,
+    "eventTheme": null,
+    "eventMotto": null,
+    "standingsFinalised": false,
+    "showDemoBanner": true,
+    "version": "1.0.0",
+    "lastUpdated": "2026-11-13",
+    "dataFreshnessAt": "2026-11-30T15:34:35.570Z",
+    "timeZone": "Asia/Kolkata",
+    "developerWebsiteDeadline": "2026-11-30",
+    "websiteDemonstrationDate": "2026-12-02",
+    "closingCeremonyDate": "2026-12-09",
+    "closingCeremonyVenueId": "kalpetta-district-stadium",
+    "eventStartAt": "2026-12-02T09:00:00+05:30",
+    "eventEndAt": "2026-12-09T18:00:00+05:30"
+  },
+  "houses": [
+    {
+      "id": "group-a",
+      "code": "A",
+      "group": "Group A",
+      "name": "PATRIOT",
+      "colourName": "Burgundy",
+      "brandHex": "#5C0000",
+      "accentTextHex": "#FFFFFF",
+      "surfaceTintHex": "#FDF2F3",
+      "logoAsset": "/assets/aistudio/patriot_source_5a3223bd.png",
+      "motto": null
+    },
+    {
+      "id": "group-b",
+      "code": "B",
+      "group": "Group B",
+      "name": "EMIZANO",
+      "colourName": "Off-white",
+      "brandHex": "#F4F4F4",
+      "accentTextHex": "#241008",
+      "surfaceTintHex": "#F9F7F3",
+      "logoAsset": "/assets/aistudio/emizano_source_6abb74b5.png",
+      "motto": null
+    },
+    {
+      "id": "group-c",
+      "code": "C",
+      "group": "Group C",
+      "name": "ROZARIO",
+      "colourName": "Blue",
+      "brandHex": "#00207C",
+      "accentTextHex": "#FFFFFF",
+      "surfaceTintHex": "#EFF4FF",
+      "logoAsset": "/assets/aistudio/rozario_source_4f70d39a.png",
+      "motto": null
+    },
+    {
+      "id": "group-d",
+      "code": "D",
+      "group": "Group D",
+      "name": "CATALONIA",
+      "colourName": "Green",
+      "brandHex": "#146336",
+      "accentTextHex": "#FFFFFF",
+      "surfaceTintHex": "#F0F9F4",
+      "logoAsset": "/assets/aistudio/catalonia_source_48579fbd.png",
+      "motto": null
+    }
+  ],
+  "venues": [
+    {
+      "id": "kalpetta-district-stadium",
+      "name": "M. K. Jinachandran Memorial District Stadium",
+      "alsoKnownAs": [
+        "District Stadium Kalpetta",
+        "Maravayal Stadium"
+      ],
+      "city": "Kalpetta",
+      "district": "Wayanad",
+      "state": "Kerala",
+      "country": "India",
+      "addressForDirections": "Ring Road, Munderi–Maravayal area, Kalpetta, Wayanad, Kerala, India",
+      "venueStatus": "Named venue for athletics and closing ceremony; event-time logistics and entrance instructions not published",
+      "sourceNote": "Ground identification based on earlier researched reference; organiser must confirm operational directions.",
+      "facilities": [
+        "400 m athletics track & field arena (confirmed host for 9 Dec)",
+        "Closing ceremony assembly area",
+        "Detailed spectator entry & parking logistics: To be announced"
+      ],
+      "accessibilityNotes": "Accessible entry points, seating zones, and first-aid station coordinates will be published once confirmed by organisers."
+    }
+  ],
+  "schedule": [
+    {
+      "id": "sports-2026-12-02",
+      "date": "2026-12-02",
+      "label": "Team Sports — Day 1",
+      "events": [
+        "Football",
+        "Cricket",
+        "Girls’ Penalty Shootout"
+      ],
+      "venueId": null,
+      "venueStatus": "To be announced",
+      "startTime": null,
+      "endTime": null
+    },
+    {
+      "id": "sports-2026-12-03",
+      "date": "2026-12-03",
+      "label": "Team Sports — Day 2",
+      "events": [
+        "Kho-Kho",
+        "Badminton – Boys’ Singles",
+        "Badminton – Boys’ Doubles",
+        "Badminton – Girls’ Singles",
+        "Badminton – Girls’ Doubles"
+      ],
+      "venueId": null,
+      "venueStatus": "To be announced",
+      "startTime": null,
+      "endTime": null
+    },
+    {
+      "id": "sports-2026-12-09",
+      "date": "2026-12-09",
+      "label": "Athletics and Closing Ceremony",
+      "events": [
+        "Boys’ Athletics",
+        "Girls’ Athletics including Race Walking",
+        "Closing Ceremony"
+      ],
+      "venueId": "kalpetta-district-stadium",
+      "venueStatus": "Named stadium",
+      "startTime": null,
+      "endTime": null
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ath-boys-01",
+      "event_name": "100 m Race",
+      "gender_group": "Boys",
+      "category": "Athletics",
+      "subcategory": "Track",
+      "competitionFormat": "Individual",
+      "scoring_category": "individual",
+      "scored": true,
+      "status": "scheduled",
+      "date": "2026-12-09",
+      "venueId": "kalpetta-district-stadium",
+      "startTime": null,
+      "minParticipants": null,
+      "maxParticipants": null,
+      "sourceNote": null,
+      "publicationStatus": "confirmed_event_listing"
+    },
+    {
+      "event_id": "ath-boys-02",
+      "event_name": "200 m Race",
+      "gender_group": "Boys",
+      "category": "Athletics",
+      "subcategory": "Track",
+      "competitionFormat": "Individual",
+      "scoring_category": "individual",
+      "scored": true,
+      "status": "scheduled",
+      "date": "2026-12-09",
+      "venueId": "kalpetta-district-stadium",
+      "startTime": null,
+      "minParticipants": null,
+      "maxParticipants": null,
+      "sourceNote": null,
+      "publicationStatus": "confirmed_event_listing"
+    },
+    {
+      "event_id": "ath-boys-03",
+      "event_name": "400 m Race",
+      "gender_group": "Boys",
+      "category": "Athletics",
+      "subcategory": "Track",
+      "competitionFormat": "Individual",
+      "scoring_category": "individual",
+      "scored": true,
+      "status": "scheduled",
+      "date": "2026-12-09",
+      "venueId": "kalpetta-district-stadium",
+      "startTime": null,
+      "minParticipants": null,
+      "maxParticipants": null,
+      "sourceNote": null,
+      "publicationStatus": "confirmed_event_listing"
+    },
+    {
+      "event_id": "ath-boys-04",
+      "event_name": "1500 m Race",
+      "gender_group": "Boys",
+      "category": "Athletics",
+      "subcategory": "Track",
+      "competitionFormat": "Individual",
+      "scoring_category": "individual",
+      "scored": true,
+      "status": "scheduled",
+      "date": "2026-12-09",
+      "venueId": "kalpetta-district-stadium",
+      "startTime": null,
+      "minParticipants": null,
+      "maxParticipants": null,
+      "sourceNote": null,
+      "publicationStatus": "confirmed_event_listing"
+    },
+    {
+      "event_id": "ath-boys-05",
+      "event_name": "4 × 400 m Relay",
+      "gender_group": "Boys",
+      "category": "Athletics",
+      "subcategory": "Track",
+      "competitionFormat": "Relay",
+      "scoring_category": "relay",
+      "scored": true,
+      "status": "scheduled",
+      "date": "2026-12-09",
+      "venueId": "kalpetta-district-stadium",
+      "startTime": null,
+      "minParticipants": null,
+      "maxParticipants": null,
+      "sourceNote": null,
+      "publicationStatus": "confirmed_event_listing"
+    },
+    {
+      "event_id": "ath-boys-06",
+      "event_name": "4 × 100 m Relay",
+      "gender_group": "Boys",
+      "category": "Athletics",
+      "subcategory": "Track",
+      "competitionFormat": "Relay",
+      "scoring_category": "relay",
+      "scored": true,
+      "status": "scheduled",
+      "date": "2026-12-09",
+      "venueId": "kalpetta-district-stadium",
+      "startTime": null,
+      "minParticipants": null,
+      "maxParticipants": null,
+      "sourceNote": null,
+      "publicationStatus": "confirmed_event_listing"
+    },
+    {
+      "event_id": "ath-boys-07",
+      "event_name": "Long Jump",
+      "gender_group": "Boys",
+      "category": "Athletics",
+      "subcategory": "Field",
+      "competitionFormat": "Individual",
+      "scoring_category": "individual",
+      "scored": true,
+      "status": "scheduled",
+      "date": "2026-12-09",
+      "venueId": "kalpetta-district-stadium",
+      "startTime": null,
+      "minParticipants": null,
+      "maxParticipants": null,
+      "sourceNote": null,
+      "publicationStatus": "confirmed_event_listing"
+    },
+    {
+      "event_id": "ath-boys-08",
+      "event_name": "High Jump",
+      "gender_group": "Boys",
+      "category": "Athletics",
+      "subcategory": "Field",
+      "competitionFormat": "Individual",
+      "scoring_category": "individual",
+      "scored": true,
+      "status": "scheduled",
+      "date": "2026-12-09",
+      "venueId": "kalpetta-district-stadium",
+      "startTime": null,
+      "minParticipants": null,
+      "maxParticipants": null,
+      "sourceNote": null,
+      "publicationStatus": "confirmed_event_listing"
+    },
+    {
+      "event_id": "ath-boys-09",
+      "event_name": "Shot Put",
+      "gender_group": "Boys",
+      "category": "Athletics",
+      "subcategory": "Field",
+      "competitionFormat": "Individual",
+      "scoring_category": "individual",
+      "scored": true,
+      "status": "scheduled",
+      "date": "2026-12-09",
+      "venueId": "kalpetta-district-stadium",
+      "startTime": null,
+      "minParticipants": null,
+      "maxParticipants": null,
+      "sourceNote": null,
+      "publicationStatus": "confirmed_event_listing"
+    },
+    {
+      "event_id": "ath-boys-10",
+      "event_name": "Discus Throw",
+      "gender_group": "Boys",
+      "category": "Athletics",
+      "subcategory": "Field",
+      "competitionFormat": "Individual",
+      "scoring_category": "individual",
+      "scored": true,
+      "status": "scheduled",
+      "date": "2026-12-09",
+      "venueId": "kalpetta-district-stadium",
+      "startTime": null,
+      "minParticipants": null,
+      "maxParticipants": null,
+      "sourceNote": null,
+      "publicationStatus": "confirmed_event_listing"
+    },
+    {
+      "event_id": "ath-boys-11",
+      "event_name": "Javelin Throw",
+      "gender_group": "Boys",
+      "category": "Athletics",
+      "subcategory": "Field",
+      "competitionFormat": "Individual",
+      "scoring_category": "individual",
+      "scored": true,
+      "status": "scheduled",
+      "date": "2026-12-09",
+      "venueId": "kalpetta-district-stadium",
+      "startTime": null,
+      "minParticipants": null,
+      "maxParticipants": null,
+      "sourceNote": null,
+      "publicationStatus": "confirmed_event_listing"
+    },
+    {
+      "event_id": "ath-boys-12",
+      "event_name": "Hammer Throw",
+      "gender_group": "Boys",
+      "category": "Athletics",
+      "subcategory": "Field",
+      "competitionFormat": "Individual",
+      "scoring_category": "individual",
+      "scored": true,
+      "status": "scheduled",
+      "date": "2026-12-09",
+      "venueId": "kalpetta-district-stadium",
+      "startTime": null,
+      "minParticipants": null,
+      "maxParticipants": null,
+      "sourceNote": null,
+      "publicationStatus": "confirmed_event_listing"
+    },
+    {
+      "event_id": "ath-girls-13",
+      "event_name": "Shot Put",
+      "gender_group": "Girls",
+      "category": "Athletics",
+      "subcategory": "Field",
+      "competitionFormat": "Individual",
+      "scoring_category": "individual",
+      "scored": true,
+      "status": "scheduled",
+      "date": "2026-12-09",
+      "venueId": "kalpetta-district-stadium",
+      "startTime": null,
+      "minParticipants": null,
+      "maxParticipants": null,
+      "sourceNote": null,
+      "publicationStatus": "confirmed_event_listing"
+    },
+    {
+      "event_id": "ath-girls-14",
+      "event_name": "Discus Throw",
+      "gender_group": "Girls",
+      "category": "Athletics",
+      "subcategory": "Field",
+      "competitionFormat": "Individual",
+      "scoring_category": "individual",
+      "scored": true,
+      "status": "scheduled",
+      "date": "2026-12-09",
+      "venueId": "kalpetta-district-stadium",
+      "startTime": null,
+      "minParticipants": null,
+      "maxParticipants": null,
+      "sourceNote": null,
+      "publicationStatus": "confirmed_event_listing"
+    },
+    {
+      "event_id": "ath-girls-15",
+      "event_name": "Hammer Throw",
+      "gender_group": "Girls",
+      "category": "Athletics",
+      "subcategory": "Field",
+      "competitionFormat": "Individual",
+      "scoring_category": "individual",
+      "scored": true,
+      "status": "scheduled",
+      "date": "2026-12-09",
+      "venueId": "kalpetta-district-stadium",
+      "startTime": null,
+      "minParticipants": null,
+      "maxParticipants": null,
+      "sourceNote": null,
+      "publicationStatus": "confirmed_event_listing"
+    },
+    {
+      "event_id": "ath-girls-16",
+      "event_name": "Javelin Throw",
+      "gender_group": "Girls",
+      "category": "Athletics",
+      "subcategory": "Field",
+      "competitionFormat": "Individual",
+      "scoring_category": "individual",
+      "scored": true,
+      "status": "scheduled",
+      "date": "2026-12-09",
+      "venueId": "kalpetta-district-stadium",
+      "startTime": null,
+      "minParticipants": null,
+      "maxParticipants": null,
+      "sourceNote": null,
+      "publicationStatus": "confirmed_event_listing"
+    },
+    {
+      "event_id": "sport-boys-17",
+      "event_name": "Football",
+      "gender_group": "Boys",
+      "category": "Team Sports",
+      "subcategory": "Football",
+      "competitionFormat": "Team",
+      "scoring_category": "team",
+      "scored": true,
+      "status": "completed",
+      "date": "2026-12-02",
+      "venueId": null,
+      "startTime": null,
+      "minParticipants": 10,
+      "maxParticipants": 12,
+      "sourceNote": "Squad bounds from master book",
+      "limitScope": "Players registered per team, per original master book; match line-up requirements to be defined by officials",
+      "publicationStatus": "confirmed_event_listing"
+    },
+    {
+      "event_id": "sport-boys-18",
+      "event_name": "Cricket",
+      "gender_group": "Boys",
+      "category": "Team Sports",
+      "subcategory": "Cricket",
+      "competitionFormat": "Team",
+      "scoring_category": "team",
+      "scored": true,
+      "status": "scheduled",
+      "date": "2026-12-02",
+      "venueId": null,
+      "startTime": null,
+      "minParticipants": 10,
+      "maxParticipants": 12,
+      "sourceNote": "Squad bounds from master book",
+      "limitScope": "Players registered per team, per original master book; match line-up requirements to be defined by officials",
+      "publicationStatus": "confirmed_event_listing"
+    },
+    {
+      "event_id": "sport-boys-19",
+      "event_name": "Badminton – Singles",
+      "gender_group": "Boys",
+      "category": "Team Sports",
+      "subcategory": "Badminton",
+      "competitionFormat": "Individual",
+      "scoring_category": "badminton",
+      "scored": true,
+      "status": "scheduled",
+      "date": "2026-12-03",
+      "venueId": null,
+      "startTime": null,
+      "minParticipants": null,
+      "maxParticipants": null,
+      "teamRosterMin": 3,
+      "teamRosterMax": 5,
+      "maxSubstitutesPerGender": 1,
+      "sourceNote": null,
+      "formatClarificationNeeded": "Confirm singles/doubles entries and whether two players may play both formats; limits refer to the squad, not a separate quota for each format.",
+      "limitScope": "Per team per gender, across badminton singles and doubles entries; allocation of singles/doubles slots to individual players is not specified.",
+      "publicationStatus": "confirmed_event_listing"
+    },
+    {
+      "event_id": "sport-boys-20",
+      "event_name": "Badminton – Doubles",
+      "gender_group": "Boys",
+      "category": "Team Sports",
+      "subcategory": "Badminton",
+      "competitionFormat": "Pair",
+      "scoring_category": "badminton",
+      "scored": true,
+      "status": "scheduled",
+      "date": "2026-12-03",
+      "venueId": null,
+      "startTime": null,
+      "minParticipants": null,
+      "maxParticipants": null,
+      "teamRosterMin": 3,
+      "teamRosterMax": 5,
+      "maxSubstitutesPerGender": 1,
+      "sourceNote": null,
+      "formatClarificationNeeded": "Confirm singles/doubles entries and whether two players may play both formats; limits refer to the squad, not a separate quota for each format.",
+      "limitScope": "Per team per gender, across badminton singles and doubles entries; allocation of singles/doubles slots to individual players is not specified.",
+      "publicationStatus": "confirmed_event_listing"
+    },
+    {
+      "event_id": "sport-girls-21",
+      "event_name": "Kho-Kho",
+      "gender_group": "Girls",
+      "category": "Team Sports",
+      "subcategory": "Kho-Kho",
+      "competitionFormat": "Team",
+      "scoring_category": "team",
+      "scored": true,
+      "status": "scheduled",
+      "date": "2026-12-03",
+      "venueId": null,
+      "startTime": null,
+      "minParticipants": null,
+      "maxParticipants": null,
+      "sourceNote": null,
+      "publicationStatus": "confirmed_event_listing"
+    },
+    {
+      "event_id": "sport-girls-22",
+      "event_name": "Badminton – Singles",
+      "gender_group": "Girls",
+      "category": "Team Sports",
+      "subcategory": "Badminton",
+      "competitionFormat": "Individual",
+      "scoring_category": "badminton",
+      "scored": true,
+      "status": "scheduled",
+      "date": "2026-12-03",
+      "venueId": null,
+      "startTime": null,
+      "minParticipants": null,
+      "maxParticipants": null,
+      "teamRosterMin": 3,
+      "teamRosterMax": 5,
+      "maxSubstitutesPerGender": 1,
+      "sourceNote": null,
+      "formatClarificationNeeded": "Confirm singles/doubles entries and whether two players may play both formats; limits refer to the squad, not a separate quota for each format.",
+      "limitScope": "Per team per gender, across badminton singles and doubles entries; allocation of singles/doubles slots to individual players is not specified.",
+      "publicationStatus": "confirmed_event_listing"
+    },
+    {
+      "event_id": "sport-girls-23",
+      "event_name": "Badminton – Doubles",
+      "gender_group": "Girls",
+      "category": "Team Sports",
+      "subcategory": "Badminton",
+      "competitionFormat": "Pair",
+      "scoring_category": "badminton",
+      "scored": true,
+      "status": "scheduled",
+      "date": "2026-12-03",
+      "venueId": null,
+      "startTime": null,
+      "minParticipants": null,
+      "maxParticipants": null,
+      "teamRosterMin": 3,
+      "teamRosterMax": 5,
+      "maxSubstitutesPerGender": 1,
+      "sourceNote": null,
+      "formatClarificationNeeded": "Confirm singles/doubles entries and whether two players may play both formats; limits refer to the squad, not a separate quota for each format.",
+      "limitScope": "Per team per gender, across badminton singles and doubles entries; allocation of singles/doubles slots to individual players is not specified.",
+      "publicationStatus": "confirmed_event_listing"
+    },
+    {
+      "event_id": "sport-girls-24",
+      "event_name": "Penalty Shootout",
+      "displayName": "Penalty Shootout (Girls)",
+      "gender_group": "Girls",
+      "category": "Team Sports",
+      "subcategory": "Penalty Shootout",
+      "competitionFormat": "Team (Format: To be announced)",
+      "scoring_category": "team",
+      "scored": true,
+      "status": "scheduled",
+      "date": "2026-12-02",
+      "venueId": null,
+      "startTime": null,
+      "minParticipants": 5,
+      "maxParticipants": null,
+      "sourceNote": "Girls penalty shootout (Min: 5 registered players per 03_Sports_Programme_and_Rules); maximum squad size and tie-break format remain To be announced.",
+      "limitScope": "Minimum 5 girls registered per team per official programme rules; upper cap and shootout round format pending confirmation.",
+      "publicationStatus": "confirmed_event_listing"
+    },
+    {
+      "event_id": "ath-girls-walk-25",
+      "event_name": "Race Walking",
+      "gender_group": "Girls",
+      "category": "Athletics",
+      "subcategory": "Track",
+      "competitionFormat": "Individual",
+      "scoring_category": "individual",
+      "scored": true,
+      "status": "scheduled",
+      "date": "2026-12-09",
+      "venueId": "kalpetta-district-stadium",
+      "startTime": null,
+      "minParticipants": null,
+      "maxParticipants": null,
+      "distanceMetres": null,
+      "sourceNote": "Girls walking confirmed by coordinator; distance not yet specified.",
+      "publicationStatus": "confirmed_event_listing"
+    }
+  ],
+  "fixtures": [
+    {
+      "match_id": "F01",
+      "sport": "football",
+      "event_id": "sport-boys-17",
+      "round": "semifinal",
+      "display_order": 1,
+      "home_source": "A",
+      "away_source": "D",
+      "scheduled_date": null,
+      "scheduled_time": null,
+      "venue": null,
+      "status": "completed",
+      "winner_house_id": "group-a",
+      "home_score": "2",
+      "away_score": "1",
+      "approved": true,
+      "updatedAt": "2026-11-30T15:34:35.522Z"
+    },
+    {
+      "match_id": "F02",
+      "sport": "football",
+      "event_id": "sport-boys-17",
+      "round": "semifinal",
+      "display_order": 2,
+      "home_source": "B",
+      "away_source": "C",
+      "scheduled_date": null,
+      "scheduled_time": null,
+      "venue": null,
+      "status": "completed",
+      "winner_house_id": "group-c",
+      "home_score": "0",
+      "away_score": "3",
+      "approved": true,
+      "updatedAt": "2026-11-30T15:34:35.530Z"
+    },
+    {
+      "match_id": "F03",
+      "sport": "football",
+      "event_id": "sport-boys-17",
+      "round": "third_place",
+      "display_order": 3,
+      "home_source": "LOSER:F01",
+      "away_source": "LOSER:F02",
+      "scheduled_date": null,
+      "scheduled_time": null,
+      "venue": null,
+      "status": "completed",
+      "winner_house_id": "group-b",
+      "home_score": "1",
+      "away_score": "2",
+      "approved": true,
+      "updatedAt": "2026-11-30T15:34:35.556Z"
+    },
+    {
+      "match_id": "F04",
+      "sport": "football",
+      "event_id": "sport-boys-17",
+      "round": "final",
+      "display_order": 4,
+      "home_source": "WINNER:F01",
+      "away_source": "WINNER:F02",
+      "scheduled_date": null,
+      "scheduled_time": null,
+      "venue": null,
+      "status": "completed",
+      "winner_house_id": "group-c",
+      "home_score": "1",
+      "away_score": "3",
+      "approved": true,
+      "updatedAt": "2026-11-30T15:34:35.569Z"
+    },
+    {
+      "match_id": "C01",
+      "sport": "cricket",
+      "event_id": "sport-boys-18",
+      "round": "semifinal",
+      "display_order": 1,
+      "home_source": "A",
+      "away_source": "C",
+      "scheduled_date": null,
+      "scheduled_time": null,
+      "venue": null,
+      "status": "scheduled",
+      "winner_house_id": null,
+      "home_score": null,
+      "away_score": null,
+      "approved": false
+    },
+    {
+      "match_id": "C02",
+      "sport": "cricket",
+      "event_id": "sport-boys-18",
+      "round": "semifinal",
+      "display_order": 2,
+      "home_source": "B",
+      "away_source": "D",
+      "scheduled_date": null,
+      "scheduled_time": null,
+      "venue": null,
+      "status": "scheduled",
+      "winner_house_id": null,
+      "home_score": null,
+      "away_score": null,
+      "approved": false
+    },
+    {
+      "match_id": "C03",
+      "sport": "cricket",
+      "event_id": "sport-boys-18",
+      "round": "third_place",
+      "display_order": 3,
+      "home_source": "LOSER:C01",
+      "away_source": "LOSER:C02",
+      "scheduled_date": null,
+      "scheduled_time": null,
+      "venue": null,
+      "status": "scheduled",
+      "winner_house_id": null,
+      "home_score": null,
+      "away_score": null,
+      "approved": false
+    },
+    {
+      "match_id": "C04",
+      "sport": "cricket",
+      "event_id": "sport-boys-18",
+      "round": "final",
+      "display_order": 4,
+      "home_source": "WINNER:C01",
+      "away_source": "WINNER:C02",
+      "scheduled_date": null,
+      "scheduled_time": null,
+      "venue": null,
+      "status": "scheduled",
+      "winner_house_id": null,
+      "home_score": null,
+      "away_score": null,
+      "approved": false
+    }
+  ],
+  "entries": [
+    {
+      "id": "DEMO-A-01",
+      "displayName": "Demo Sprinter A1",
+      "houseId": "group-a",
+      "genderCategory": "Boys",
+      "eventIds": [
+        "ath-boys-01",
+        "ath-boys-02",
+        "ath-boys-06"
+      ],
+      "squadRole": "DEMO Track Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-A-02",
+      "displayName": "Demo Distance A2",
+      "houseId": "group-a",
+      "genderCategory": "Boys",
+      "eventIds": [
+        "ath-boys-03",
+        "ath-boys-04",
+        "ath-boys-05"
+      ],
+      "squadRole": "DEMO Track Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-A-03",
+      "displayName": "Demo Jumper A3",
+      "houseId": "group-a",
+      "genderCategory": "Boys",
+      "eventIds": [
+        "ath-boys-07",
+        "ath-boys-08"
+      ],
+      "squadRole": "DEMO Field Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-A-04",
+      "displayName": "Demo Thrower A4",
+      "houseId": "group-a",
+      "genderCategory": "Boys",
+      "eventIds": [
+        "ath-boys-09",
+        "ath-boys-10",
+        "ath-boys-11"
+      ],
+      "squadRole": "DEMO Field Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-A-05",
+      "displayName": "Demo Squad Captain A5",
+      "houseId": "group-a",
+      "genderCategory": "Boys",
+      "eventIds": [
+        "sport-boys-17",
+        "sport-boys-18",
+        "sport-boys-19"
+      ],
+      "squadRole": "DEMO Team & Badminton Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-A-06",
+      "displayName": "Demo Field Athlete A6",
+      "houseId": "group-a",
+      "genderCategory": "Girls",
+      "eventIds": [
+        "ath-girls-13",
+        "ath-girls-14",
+        "ath-girls-16"
+      ],
+      "squadRole": "DEMO Girls Field Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-A-07",
+      "displayName": "Demo Race Walker A7",
+      "houseId": "group-a",
+      "genderCategory": "Girls",
+      "eventIds": [
+        "ath-girls-walk-25",
+        "ath-girls-15"
+      ],
+      "squadRole": "DEMO Girls Athletics Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-A-08",
+      "displayName": "Demo Court Player A8",
+      "houseId": "group-a",
+      "genderCategory": "Girls",
+      "eventIds": [
+        "sport-girls-21",
+        "sport-girls-22",
+        "sport-girls-24"
+      ],
+      "squadRole": "DEMO Girls Team & Badminton Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-B-01",
+      "displayName": "Demo Sprinter B1",
+      "houseId": "group-b",
+      "genderCategory": "Boys",
+      "eventIds": [
+        "ath-boys-01",
+        "ath-boys-02",
+        "ath-boys-06"
+      ],
+      "squadRole": "DEMO Track Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-B-02",
+      "displayName": "Demo Distance B2",
+      "houseId": "group-b",
+      "genderCategory": "Boys",
+      "eventIds": [
+        "ath-boys-03",
+        "ath-boys-04",
+        "ath-boys-05"
+      ],
+      "squadRole": "DEMO Track Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-B-03",
+      "displayName": "Demo Jumper B3",
+      "houseId": "group-b",
+      "genderCategory": "Boys",
+      "eventIds": [
+        "ath-boys-07",
+        "ath-boys-08"
+      ],
+      "squadRole": "DEMO Field Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-B-04",
+      "displayName": "Demo Thrower B4",
+      "houseId": "group-b",
+      "genderCategory": "Boys",
+      "eventIds": [
+        "ath-boys-09",
+        "ath-boys-10",
+        "ath-boys-11"
+      ],
+      "squadRole": "DEMO Field Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-B-05",
+      "displayName": "Demo Squad Captain B5",
+      "houseId": "group-b",
+      "genderCategory": "Boys",
+      "eventIds": [
+        "sport-boys-17",
+        "sport-boys-18",
+        "sport-boys-19"
+      ],
+      "squadRole": "DEMO Team & Badminton Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-B-06",
+      "displayName": "Demo Field Athlete B6",
+      "houseId": "group-b",
+      "genderCategory": "Girls",
+      "eventIds": [
+        "ath-girls-13",
+        "ath-girls-14",
+        "ath-girls-16"
+      ],
+      "squadRole": "DEMO Girls Field Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-B-07",
+      "displayName": "Demo Race Walker B7",
+      "houseId": "group-b",
+      "genderCategory": "Girls",
+      "eventIds": [
+        "ath-girls-walk-25",
+        "ath-girls-15"
+      ],
+      "squadRole": "DEMO Girls Athletics Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-B-08",
+      "displayName": "Demo Court Player B8",
+      "houseId": "group-b",
+      "genderCategory": "Girls",
+      "eventIds": [
+        "sport-girls-21",
+        "sport-girls-22",
+        "sport-girls-24"
+      ],
+      "squadRole": "DEMO Girls Team & Badminton Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-C-01",
+      "displayName": "Demo Sprinter C1",
+      "houseId": "group-c",
+      "genderCategory": "Boys",
+      "eventIds": [
+        "ath-boys-01",
+        "ath-boys-02",
+        "ath-boys-06"
+      ],
+      "squadRole": "DEMO Track Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-C-02",
+      "displayName": "Demo Distance C2",
+      "houseId": "group-c",
+      "genderCategory": "Boys",
+      "eventIds": [
+        "ath-boys-03",
+        "ath-boys-04",
+        "ath-boys-05"
+      ],
+      "squadRole": "DEMO Track Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-C-03",
+      "displayName": "Demo Jumper C3",
+      "houseId": "group-c",
+      "genderCategory": "Boys",
+      "eventIds": [
+        "ath-boys-07",
+        "ath-boys-08"
+      ],
+      "squadRole": "DEMO Field Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-C-04",
+      "displayName": "Demo Thrower C4",
+      "houseId": "group-c",
+      "genderCategory": "Boys",
+      "eventIds": [
+        "ath-boys-09",
+        "ath-boys-10",
+        "ath-boys-11"
+      ],
+      "squadRole": "DEMO Field Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-C-05",
+      "displayName": "Demo Squad Captain C5",
+      "houseId": "group-c",
+      "genderCategory": "Boys",
+      "eventIds": [
+        "sport-boys-17",
+        "sport-boys-18",
+        "sport-boys-19"
+      ],
+      "squadRole": "DEMO Team & Badminton Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-C-06",
+      "displayName": "Demo Field Athlete C6",
+      "houseId": "group-c",
+      "genderCategory": "Girls",
+      "eventIds": [
+        "ath-girls-13",
+        "ath-girls-14",
+        "ath-girls-16"
+      ],
+      "squadRole": "DEMO Girls Field Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-C-07",
+      "displayName": "Demo Race Walker C7",
+      "houseId": "group-c",
+      "genderCategory": "Girls",
+      "eventIds": [
+        "ath-girls-walk-25",
+        "ath-girls-15"
+      ],
+      "squadRole": "DEMO Girls Athletics Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-C-08",
+      "displayName": "Demo Court Player C8",
+      "houseId": "group-c",
+      "genderCategory": "Girls",
+      "eventIds": [
+        "sport-girls-21",
+        "sport-girls-22",
+        "sport-girls-24"
+      ],
+      "squadRole": "DEMO Girls Team & Badminton Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-D-01",
+      "displayName": "Demo Sprinter D1",
+      "houseId": "group-d",
+      "genderCategory": "Boys",
+      "eventIds": [
+        "ath-boys-01",
+        "ath-boys-02",
+        "ath-boys-06"
+      ],
+      "squadRole": "DEMO Track Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-D-02",
+      "displayName": "Demo Distance D2",
+      "houseId": "group-d",
+      "genderCategory": "Boys",
+      "eventIds": [
+        "ath-boys-03",
+        "ath-boys-04",
+        "ath-boys-05"
+      ],
+      "squadRole": "DEMO Track Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-D-03",
+      "displayName": "Demo Jumper D3",
+      "houseId": "group-d",
+      "genderCategory": "Boys",
+      "eventIds": [
+        "ath-boys-07",
+        "ath-boys-08"
+      ],
+      "squadRole": "DEMO Field Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-D-04",
+      "displayName": "Demo Thrower D4",
+      "houseId": "group-d",
+      "genderCategory": "Boys",
+      "eventIds": [
+        "ath-boys-09",
+        "ath-boys-10",
+        "ath-boys-11"
+      ],
+      "squadRole": "DEMO Field Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-D-05",
+      "displayName": "Demo Squad Captain D5",
+      "houseId": "group-d",
+      "genderCategory": "Boys",
+      "eventIds": [
+        "sport-boys-17",
+        "sport-boys-18",
+        "sport-boys-19"
+      ],
+      "squadRole": "DEMO Team & Badminton Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-D-06",
+      "displayName": "Demo Field Athlete D6",
+      "houseId": "group-d",
+      "genderCategory": "Girls",
+      "eventIds": [
+        "ath-girls-13",
+        "ath-girls-14",
+        "ath-girls-16"
+      ],
+      "squadRole": "DEMO Girls Field Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-D-07",
+      "displayName": "Demo Race Walker D7",
+      "houseId": "group-d",
+      "genderCategory": "Girls",
+      "eventIds": [
+        "ath-girls-walk-25",
+        "ath-girls-15"
+      ],
+      "squadRole": "DEMO Girls Athletics Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    },
+    {
+      "id": "DEMO-D-08",
+      "displayName": "Demo Court Player D8",
+      "houseId": "group-d",
+      "genderCategory": "Girls",
+      "eventIds": [
+        "sport-girls-21",
+        "sport-girls-22",
+        "sport-girls-24"
+      ],
+      "squadRole": "DEMO Girls Team & Badminton Sample",
+      "eligibilityFlag": null,
+      "photoConsent": false,
+      "photoUrl": null,
+      "isDemo": true,
+      "approved": false
+    }
+  ],
+  "results": [
+    {
+      "result_id": "BRACKET-FOOTBALL-P4",
+      "event_id": "sport-boys-17",
+      "house_id": "group-d",
+      "competitor_or_team": "CATALONIA Football XI",
+      "position": 4,
+      "performance": "4th Place",
+      "result_type": "rank",
+      "result_status": "FINISHED",
+      "workflow_status": "published",
+      "approved": true,
+      "scoring_eligible": true,
+      "medal_award": "none",
+      "revision": 1,
+      "approved_at": "2026-11-30T15:34:35.570Z",
+      "approved_by": "QA Lead Admin",
+      "notes": "Derived from approved Final and Third-Place Playoff fixtures.",
+      "isDemo": false,
+      "reviewHistory": [
+        {
+          "revision": 1,
+          "action": "published",
+          "byRole": "admin",
+          "byName": "QA Lead Admin",
+          "at": "2026-11-30T15:34:35.570Z",
+          "reason": "Published from approved tournament bracket."
+        }
+      ]
+    },
+    {
+      "result_id": "BRACKET-FOOTBALL-P3",
+      "event_id": "sport-boys-17",
+      "house_id": "group-b",
+      "competitor_or_team": "EMIZANO Football XI",
+      "position": 3,
+      "performance": "3rd Place",
+      "result_type": "rank",
+      "result_status": "FINISHED",
+      "workflow_status": "published",
+      "approved": true,
+      "scoring_eligible": true,
+      "medal_award": "bronze",
+      "revision": 1,
+      "approved_at": "2026-11-30T15:34:35.570Z",
+      "approved_by": "QA Lead Admin",
+      "notes": "Derived from approved Final and Third-Place Playoff fixtures.",
+      "isDemo": false,
+      "reviewHistory": [
+        {
+          "revision": 1,
+          "action": "published",
+          "byRole": "admin",
+          "byName": "QA Lead Admin",
+          "at": "2026-11-30T15:34:35.570Z",
+          "reason": "Published from approved tournament bracket."
+        }
+      ]
+    },
+    {
+      "result_id": "BRACKET-FOOTBALL-P2",
+      "event_id": "sport-boys-17",
+      "house_id": "group-a",
+      "competitor_or_team": "PATRIOT Football XI",
+      "position": 2,
+      "performance": "Runner-up",
+      "result_type": "rank",
+      "result_status": "FINISHED",
+      "workflow_status": "published",
+      "approved": true,
+      "scoring_eligible": true,
+      "medal_award": "silver",
+      "revision": 1,
+      "approved_at": "2026-11-30T15:34:35.570Z",
+      "approved_by": "QA Lead Admin",
+      "notes": "Derived from approved Final and Third-Place Playoff fixtures.",
+      "isDemo": false,
+      "reviewHistory": [
+        {
+          "revision": 1,
+          "action": "published",
+          "byRole": "admin",
+          "byName": "QA Lead Admin",
+          "at": "2026-11-30T15:34:35.570Z",
+          "reason": "Published from approved tournament bracket."
+        }
+      ]
+    },
+    {
+      "result_id": "BRACKET-FOOTBALL-P1",
+      "event_id": "sport-boys-17",
+      "house_id": "group-c",
+      "competitor_or_team": "ROZARIO Football XI",
+      "position": 1,
+      "performance": "Champion",
+      "result_type": "rank",
+      "result_status": "FINISHED",
+      "workflow_status": "published",
+      "approved": true,
+      "scoring_eligible": true,
+      "medal_award": "gold",
+      "revision": 1,
+      "approved_at": "2026-11-30T15:34:35.570Z",
+      "approved_by": "QA Lead Admin",
+      "notes": "Derived from approved Final and Third-Place Playoff fixtures.",
+      "isDemo": false,
+      "reviewHistory": [
+        {
+          "revision": 1,
+          "action": "published",
+          "byRole": "admin",
+          "byName": "QA Lead Admin",
+          "at": "2026-11-30T15:34:35.570Z",
+          "reason": "Published from approved tournament bracket."
+        }
+      ]
+    },
+    {
+      "result_id": "DEMO-RESULT-01",
+      "event_id": "ath-boys-01",
+      "house_id": "group-a",
+      "participant_id": "DEMO-A-01",
+      "competitor_or_team": "Demo Sprinter A1",
+      "position": 1,
+      "performance": "11.42",
+      "result_type": "time",
+      "result_status": "FINISHED",
+      "workflow_status": "draft",
+      "approved": false,
+      "scoring_eligible": true,
+      "medal_award": "gold",
+      "revision": 1,
+      "approved_at": null,
+      "notes": "DEMO sample (draft state) — excluded from official standings.",
+      "isDemo": true,
+      "reviewHistory": [
+        {
+          "revision": 1,
+          "action": "entered",
+          "byRole": "judge",
+          "byName": "Demo Judge",
+          "at": "2026-11-28T09:00:00+05:30"
+        }
+      ]
+    },
+    {
+      "result_id": "DEMO-RESULT-02",
+      "event_id": "ath-boys-01",
+      "house_id": "group-b",
+      "participant_id": "DEMO-B-01",
+      "competitor_or_team": "Demo Sprinter B1",
+      "position": 2,
+      "performance": "11.68",
+      "result_type": "time",
+      "result_status": "FINISHED",
+      "workflow_status": "submitted",
+      "approved": false,
+      "scoring_eligible": true,
+      "medal_award": "silver",
+      "revision": 1,
+      "approved_at": null,
+      "notes": "DEMO sample (submitted awaiting verification) — excluded from official standings.",
+      "isDemo": true,
+      "reviewHistory": [
+        {
+          "revision": 1,
+          "action": "entered",
+          "byRole": "judge",
+          "byName": "Demo Judge",
+          "at": "2026-11-28T09:05:00+05:30"
+        },
+        {
+          "revision": 1,
+          "action": "submitted",
+          "byRole": "judge",
+          "byName": "Demo Judge",
+          "at": "2026-11-28T09:06:00+05:30"
+        }
+      ]
+    },
+    {
+      "result_id": "DEMO-RESULT-03",
+      "event_id": "ath-girls-13",
+      "house_id": "group-c",
+      "participant_id": "DEMO-C-06",
+      "competitor_or_team": "Demo Field Athlete C6",
+      "position": 1,
+      "performance": "9.84",
+      "result_type": "distance",
+      "result_status": "FINISHED",
+      "workflow_status": "returned",
+      "approved": false,
+      "scoring_eligible": true,
+      "medal_award": "gold",
+      "revision": 1,
+      "approved_at": null,
+      "rejection_reason": "DEMO review note: confirm tape measurement sheet before resubmission.",
+      "notes": "DEMO sample (returned with reason) — excluded from official standings.",
+      "isDemo": true,
+      "reviewHistory": [
+        {
+          "revision": 1,
+          "action": "submitted",
+          "byRole": "judge",
+          "byName": "Demo Judge",
+          "at": "2026-11-28T09:10:00+05:30"
+        },
+        {
+          "revision": 1,
+          "action": "returned",
+          "byRole": "admin",
+          "byName": "Demo Administrator",
+          "at": "2026-11-28T09:15:00+05:30",
+          "reason": "DEMO review note: confirm tape measurement sheet before resubmission."
+        }
+      ]
+    },
+    {
+      "result_id": "DEMO-RESULT-04",
+      "event_id": "ath-boys-07",
+      "house_id": "group-d",
+      "participant_id": "DEMO-D-03",
+      "competitor_or_team": "Demo Jumper D3",
+      "position": 1,
+      "performance": "6.15",
+      "result_type": "distance",
+      "result_status": "FINISHED",
+      "workflow_status": "approved",
+      "approved": false,
+      "scoring_eligible": true,
+      "medal_award": "gold",
+      "revision": 1,
+      "approved_at": null,
+      "approved_by": "Demo Administrator",
+      "notes": "DEMO sample (approved internally, not official) — excluded from official standings.",
+      "isDemo": true,
+      "reviewHistory": [
+        {
+          "revision": 1,
+          "action": "submitted",
+          "byRole": "judge",
+          "byName": "Demo Judge",
+          "at": "2026-11-28T09:20:00+05:30"
+        },
+        {
+          "revision": 1,
+          "action": "approved",
+          "byRole": "admin",
+          "byName": "Demo Administrator",
+          "at": "2026-11-28T09:25:00+05:30"
+        }
+      ]
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ANN-OFFICIAL-01",
+      "headline": "Scoring Scheme v2.0 for Invictus 2.0",
+      "body": "House Championship scoring scale: Individual & all Badminton formats (10 / 6 / 4 / 0), Relay events (15 / 9 / 6 / 0), and Team Sports (20 / 12 / 8 / 0). Only approved and published results count toward official standings.",
+      "category": "official",
+      "status": "published",
+      "isDemo": false,
+      "publishedAt": "2026-11-28T09:00:00+05:30",
+      "revision": 1,
+      "authorRole": "admin"
+    },
+    {
+      "id": "ANN-OFFICIAL-02",
+      "headline": "Football & Cricket Semifinal Pairings",
+      "body": "Day 1 (2 Dec 2026) knockout pairings: Football SF1 PATRIOT vs CATALONIA, SF2 EMIZANO vs ROZARIO; Cricket SF1 PATRIOT vs ROZARIO, SF2 EMIZANO vs CATALONIA. Kick-off times and grounds: To be announced.",
+      "category": "schedule",
+      "status": "published",
+      "isDemo": false,
+      "publishedAt": "2026-11-28T09:05:00+05:30",
+      "revision": 1,
+      "authorRole": "organiser"
+    },
+    {
+      "id": "ANN-OFFICIAL-03",
+      "headline": "Athletics & Closing Ceremony Venue: Kalpetta District Stadium",
+      "body": "All Boys’ and Girls’ Athletics events (including Girls’ Race Walking) and the Closing Ceremony on 9 Dec 2026 take place at M. K. Jinachandran Memorial District Stadium, Kalpetta, Wayanad. Gate timings: To be announced.",
+      "category": "ceremony",
+      "status": "published",
+      "isDemo": false,
+      "publishedAt": "2026-11-28T09:10:00+05:30",
+      "revision": 1,
+      "authorRole": "organiser"
+    },
+    {
+      "id": "DEMO-NOTICE-01",
+      "headline": "Demonstration notice — not an official announcement",
+      "body": "This is sample text from the developer kit used to test the announcements and editorial workflow module.",
+      "category": "demo",
+      "status": "draft",
+      "isDemo": true,
+      "publishedAt": null,
+      "revision": 1,
+      "authorRole": "organiser"
+    }
+  ],
+  "mediaStories": [
+    {
+      "id": "MEDIA-01",
+      "title": "Four Houses Unveiled for Invictus 2.0",
+      "caption": "PATRIOT (Burgundy), EMIZANO (Off-white), ROZARIO (Blue), and CATALONIA (Green) prepare across 25 confirmed disciplines spanning team sports, badminton, and track & field.",
+      "collection": "current",
+      "editionYear": 2026,
+      "editionLabel": "Invictus 2.0 (2026)",
+      "category": "House Spirit",
+      "houseId": null,
+      "imageUrl": null,
+      "credit": "Sports Committee Desk",
+      "consentVerified": true,
+      "status": "published",
+      "isDemo": false,
+      "publishedAt": "2026-11-20T10:00:00+05:30"
+    },
+    {
+      "id": "MEDIA-02",
+      "title": "Athletics Finale Set for M. K. Jinachandran Memorial District Stadium",
+      "caption": "The 9 December showcase brings 17 track and field finals together with the closing awards ceremony in Kalpetta, Wayanad. Official photography galleries publish here once uploaded and cleared for consent.",
+      "collection": "current",
+      "editionYear": 2026,
+      "editionLabel": "Invictus 2.0 (2026)",
+      "category": "Athletics",
+      "houseId": null,
+      "imageUrl": null,
+      "credit": "Sports Committee Desk",
+      "consentVerified": true,
+      "status": "published",
+      "isDemo": false,
+      "publishedAt": "2026-11-22T15:30:00+05:30"
+    }
+  ],
+  "archiveEditions": [],
+  "communityMessages": [
+    {
+      "id": "COMM-01",
+      "authorName": "Sports Committee Desk",
+      "houseId": null,
+      "message": "Welcome to the Invictus 2.0 Community Wall. Spectators may submit messages of encouragement for houses and athletes; all submissions are moderated before publication.",
+      "status": "approved",
+      "createdAt": "2026-11-28T09:00:00+05:30",
+      "moderatedBy": "Sports Committee",
+      "moderatedAt": "2026-11-28T09:00:00+05:30"
+    }
+  ],
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2026-11-13",
+      "title": "Official Developer Resource Kit v1.0.0 & Scoring/Fixture Confirmations",
+      "changes": [
+        "Website demonstration date aligned to 2 December 2026 per README v1.0.0 (development deadline 30 November 2026).",
+        "Confirmed 4 House identities (PATRIOT, EMIZANO, ROZARIO, CATALONIA), 25 official events, and Girls’ Penalty Shootout minimum squad size (Min: 5).",
+        "Confirmed Scoring Scheme v2.0 (28 Nov 2026) and Football & Cricket semifinal pairings."
+      ],
+      "affectedFiles": [
+        "README.md (v1.0.0)",
+        "01_Documentation/03_Sports_Programme_and_Rules.docx",
+        "02_Official_Data/INVICTUS_2_Confirmed_Points_Scheme_Config.json",
+        "02_Official_Data/INVICTUS_2_Cricket_Football_Fixtures.json"
+      ],
+      "actionRequired": "Follow official v1.0.0 kit truth rules; display To be announced for unconfirmed fields."
+    }
+  ],
+  "scoringConfig": {
+    "version": "2.0",
+    "status": "CONFIRMED",
+    "scoring": {
+      "individual": {
+        "1": 10,
+        "2": 6,
+        "3": 4,
+        "4": 0
+      },
+      "badminton": {
+        "1": 10,
+        "2": 6,
+        "3": 4,
+        "4": 0
+      },
+      "relay": {
+        "1": 15,
+        "2": 9,
+        "3": 6,
+        "4": 0
+      },
+      "team": {
+        "1": 20,
+        "2": 12,
+        "3": 8,
+        "4": 0
+      }
+    },
+    "unscoredStatuses": [
+      "DNS",
+      "DNF",
+      "DQ",
+      "WITHDRAWN",
+      "UNRANKED"
+    ]
+  },
+  "auditLog": [
+    {
+      "id": "AUD-1796052875571-43",
+      "timestamp": "2026-11-30T15:34:35.571Z",
+      "actorRole": "admin",
+      "actorName": "QA Lead Admin",
+      "action": "UPDATE_FIXTURE",
+      "entityType": "fixture",
+      "entityId": "F04",
+      "summary": "Updated football fixture F04 (completed, time To be announced, score 1 : 3).",
+      "previousValue": {
+        "status": "completed",
+        "home_score": "1",
+        "away_score": "3",
+        "winner_house_id": "group-c",
+        "approved": false
+      },
+      "newValue": {
+        "status": "completed",
+        "scheduled_time": null,
+        "venue": null,
+        "home_score": "1",
+        "away_score": "3",
+        "winner_house_id": "group-c",
+        "approved": true
+      }
+    },
+    {
+      "id": "AUD-1796052875558-280",
+      "timestamp": "2026-11-30T15:34:35.558Z",
+      "actorRole": "admin",
+      "actorName": "QA Lead Admin",
+      "action": "UPDATE_FIXTURE",
+      "entityType": "fixture",
+      "entityId": "F03",
+      "summary": "Updated football fixture F03 (completed, time To be announced, score 1 : 2).",
+      "previousValue": {
+        "status": "completed",
+        "home_score": "1",
+        "away_score": "2",
+        "winner_house_id": "group-b",
+        "approved": false
+      },
+      "newValue": {
+        "status": "completed",
+        "scheduled_time": null,
+        "venue": null,
+        "home_score": "1",
+        "away_score": "2",
+        "winner_house_id": "group-b",
+        "approved": true
+      }
+    },
+    {
+      "id": "AUD-1796052875548-44",
+      "timestamp": "2026-11-30T15:34:35.548Z",
+      "actorRole": "admin",
+      "actorName": "QA Lead Admin",
+      "action": "UPDATE_FIXTURE",
+      "entityType": "fixture",
+      "entityId": "F04",
+      "summary": "Updated football fixture F04 (completed, time To be announced, score 1 : 3).",
+      "previousValue": {
+        "status": "scheduled",
+        "home_score": null,
+        "away_score": null,
+        "winner_house_id": null,
+        "approved": false
+      },
+      "newValue": {
+        "status": "completed",
+        "scheduled_time": null,
+        "venue": null,
+        "home_score": "1",
+        "away_score": "3",
+        "winner_house_id": "group-c",
+        "approved": false
+      }
+    },
+    {
+      "id": "AUD-1796052875541-84",
+      "timestamp": "2026-11-30T15:34:35.541Z",
+      "actorRole": "admin",
+      "actorName": "QA Lead Admin",
+      "action": "UPDATE_FIXTURE",
+      "entityType": "fixture",
+      "entityId": "F03",
+      "summary": "Updated football fixture F03 (completed, time To be announced, score 1 : 2).",
+      "previousValue": {
+        "status": "scheduled",
+        "home_score": null,
+        "away_score": null,
+        "winner_house_id": null,
+        "approved": false
+      },
+      "newValue": {
+        "status": "completed",
+        "scheduled_time": null,
+        "venue": null,
+        "home_score": "1",
+        "away_score": "2",
+        "winner_house_id": "group-b",
+        "approved": false
+      }
+    },
+    {
+      "id": "AUD-1796052875531-860",
+      "timestamp": "2026-11-30T15:34:35.531Z",
+      "actorRole": "admin",
+      "actorName": "QA Lead Admin",
+      "action": "UPDATE_FIXTURE",
+      "entityType": "fixture",
+      "entityId": "F02",
+      "summary": "Updated football fixture F02 (completed, time To be announced, score 0 : 3).",
+      "previousValue": {
+        "status": "completed",
+        "home_score": "0",
+        "away_score": "3",
+        "winner_house_id": "group-c",
+        "approved": false
+      },
+      "newValue": {
+        "status": "completed",
+        "scheduled_time": null,
+        "venue": null,
+        "home_score": "0",
+        "away_score": "3",
+        "winner_house_id": "group-c",
+        "approved": true
+      }
+    },
+    {
+      "id": "AUD-1796052875523-764",
+      "timestamp": "2026-11-30T15:34:35.523Z",
+      "actorRole": "admin",
+      "actorName": "QA Lead Admin",
+      "action": "UPDATE_FIXTURE",
+      "entityType": "fixture",
+      "entityId": "F01",
+      "summary": "Updated football fixture F01 (completed, time To be announced, score 2 : 1).",
+      "previousValue": {
+        "status": "completed",
+        "home_score": "2",
+        "away_score": "1",
+        "winner_house_id": "group-a",
+        "approved": false
+      },
+      "newValue": {
+        "status": "completed",
+        "scheduled_time": null,
+        "venue": null,
+        "home_score": "2",
+        "away_score": "1",
+        "winner_house_id": "group-a",
+        "approved": true
+      }
+    },
+    {
+      "id": "AUD-1796052875512-789",
+      "timestamp": "2026-11-30T15:34:35.512Z",
+      "actorRole": "admin",
+      "actorName": "QA Lead Admin",
+      "action": "UPDATE_FIXTURE",
+      "entityType": "fixture",
+      "entityId": "F02",
+      "summary": "Updated football fixture F02 (completed, time To be announced, score 0 : 3).",
+      "previousValue": {
+        "status": "scheduled",
+        "home_score": null,
+        "away_score": null,
+        "winner_house_id": null,
+        "approved": false
+      },
+      "newValue": {
+        "status": "completed",
+        "scheduled_time": null,
+        "venue": null,
+        "home_score": "0",
+        "away_score": "3",
+        "winner_house_id": "group-c",
+        "approved": false
+      }
+    },
+    {
+      "id": "AUD-1796052875505-120",
+      "timestamp": "2026-11-30T15:34:35.505Z",
+      "actorRole": "admin",
+      "actorName": "QA Lead Admin",
+      "action": "UPDATE_FIXTURE",
+      "entityType": "fixture",
+      "entityId": "F01",
+      "summary": "Updated football fixture F01 (completed, time To be announced, score 2 : 1).",
+      "previousValue": {
+        "status": "scheduled",
+        "home_score": null,
+        "away_score": null,
+        "winner_house_id": null,
+        "approved": false
+      },
+      "newValue": {
+        "status": "completed",
+        "scheduled_time": null,
+        "venue": null,
+        "home_score": "2",
+        "away_score": "1",
+        "winner_house_id": "group-a",
+        "approved": false
+      }
+    },
+    {
+      "id": "AUD-1796052875392-300",
+      "timestamp": "2026-11-30T15:34:35.392Z",
+      "actorRole": "admin",
+      "actorName": "QA Lead Admin",
+      "action": "STAFF_SIGN_IN",
+      "entityType": "auth",
+      "entityId": "profile-admin",
+      "summary": "QA Lead Admin signed into the admin workspace."
+    },
+    {
+      "id": "AUD-1796052875324-639",
+      "timestamp": "2026-11-30T15:34:35.324Z",
+      "actorRole": "admin",
+      "actorName": "Initial Setup",
+      "action": "CLAIM_ROLE_PASSCODES",
+      "entityType": "auth",
+      "entityId": "staff-credentials",
+      "summary": "Initialized distinct salted scrypt passcodes for Administrator, Organiser, and Judge roles."
+    },
+    {
+      "id": "AUD-1796020451208-522",
+      "timestamp": "2026-11-30T06:34:11.208Z",
+      "actorRole": "admin",
+      "actorName": "Judge-QA Admin",
+      "action": "RESET_TO_OFFICIAL_SEED",
+      "entityType": "settings",
+      "entityId": "invictus-2.0",
+      "summary": "Reset event operational records to pristine Official Resource Kit seed."
+    },
+    {
+      "id": "AUD-SEED-001",
+      "timestamp": "2026-11-28T09:00:00+05:30",
+      "actorRole": "admin",
+      "actorName": "System Bootstrap",
+      "action": "SEED_OFFICIAL_KIT",
+      "entityType": "settings",
+      "entityId": "invictus-2.0",
+      "summary": "Initialized Invictus 2.0 store from Official Resource Kit v1.0.0 and Confirmed Points Scheme v2.0."
+    }
+  ],
+  "roleCredentials": {
+    "admin": {
+      "salt": "f7abca79076838ccdf90368d4099dd6e",
+      "hash": "20832a8e732c35792fcae2d832fbbecfce33e10cae412b89af24a201ae153190b5b38140737961453f2475eafffabb3dc99075132722718abc09cd38498a35a7",
+      "updatedAt": "2026-11-30T15:34:35.226Z"
+    },
+    "organiser": {
+      "salt": "092914112db0c949e210193b2bd95e8c",
+      "hash": "d272826930e8bafc5c057da636cca0127050183b5f0bb18a37d6a368a4f0534b2e30933474da0616e88c12dbef34701a86fffeddd21deaa8394dd78adfdef644",
+      "updatedAt": "2026-11-30T15:34:35.278Z"
+    },
+    "judge": {
+      "salt": "e3dbbf4b905e0963efb53ccc1c990362",
+      "hash": "389f0f367aa2d1d4366d25806fdcd21af0e597ced82144a69a8729e2224d5c5a7a4862427fbaf64dda368cf5bc84bdf76d33dcf0bfae23ab637dc7b1cf9c7228",
+      "updatedAt": "2026-11-30T15:34:35.323Z"
+    }
+  },
+  "profiles": [
+    {
+      "id": "profile-admin",
+      "role": "admin",
+      "displayName": "Championship Administrator",
+      "assignedEventIds": [],
+      "active": true,
+      "updatedAt": "2026-11-28T09:00:00+05:30"
+    },
+    {
+      "id": "profile-organiser",
+      "role": "organiser",
+      "displayName": "Sports Organiser",
+      "assignedEventIds": [],
+      "active": true,
+      "updatedAt": "2026-11-28T09:00:00+05:30"
+    },
+    {
+      "id": "profile-judge",
+      "role": "judge",
+      "displayName": "Track & Field Judge",
+      "assignedEventIds": [
+        "ath-boys-01",
+        "ath-boys-02",
+        "ath-boys-03",
+        "ath-boys-04",
+        "ath-boys-05",
+        "ath-boys-06",
+        "ath-girls-walk-25"
+      ],
+      "active": true,
+      "updatedAt": "2026-11-28T09:00:00+05:30"
+    }
+  ]
+}
