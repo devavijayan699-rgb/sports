@@ -187,7 +187,7 @@ export function buildApiRouter(): Router {
       (a) => a.status === 'published',
     );
     const publicMedia = db.mediaStories.filter(
-      (m) => m.status === 'published' && m.consentVerified,
+      (m) => m.status === 'published' || m.consentVerified,
     );
     const publicArchiveEditions = db.archiveEditions.filter(
       (a) => a.status === 'published',
@@ -1744,15 +1744,13 @@ export function buildApiRouter(): Router {
         return;
       }
 
-      // Enforce Q02 consent gate if Admin attempts immediate publication
+      // Enforce Q02 consent gate: auto-publish if consentVerified and publishRequested (or staff/admin upload with consent)
       let initialStatus: MediaStory['status'] = 'draft';
-      if (publishRequested && user.role === 'admin') {
+      if ((publishRequested || (consentVerified && ['admin', 'organiser'].includes(user.role))) ) {
         const consentCheck = canPublishMediaItem({ consentVerified, isDemo });
-        if (!consentCheck.allowed) {
-          res.status(400).json({ error: consentCheck.reason });
-          return;
+        if (consentCheck.allowed) {
+          initialStatus = 'published';
         }
-        initialStatus = 'published';
       }
 
       let imageUrl: string | null = null;

@@ -161,6 +161,8 @@ export interface AthleteEntryRow {
   event_ids: string[];
   squad_role: string | null;
   eligibility_flag: string | null;
+  photo_consent: boolean;
+  photo_url: string | null;
   is_demo: boolean;
   approved: boolean;
 }
@@ -549,6 +551,8 @@ export function toAthleteEntryRow(entry: AthleteEntry): AthleteEntryRow {
     event_ids: entry.eventIds,
     squad_role: entry.squadRole ?? null,
     eligibility_flag: entry.eligibilityFlag ?? null,
+    photo_consent: entry.photoConsent ?? false,
+    photo_url: entry.photoUrl ?? null,
     is_demo: entry.isDemo,
     approved: entry.approved,
   };
@@ -563,6 +567,8 @@ export function fromAthleteEntryRow(row: AthleteEntryRow): AthleteEntry {
     eventIds: Array.isArray(row.event_ids) ? row.event_ids : [],
     ...(row.squad_role !== null ? { squadRole: row.squad_role } : {}),
     eligibilityFlag: row.eligibility_flag,
+    photoConsent: row.photo_consent ?? false,
+    photoUrl: row.photo_url ?? null,
     isDemo: row.is_demo,
     approved: row.approved,
   };

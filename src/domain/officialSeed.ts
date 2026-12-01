@@ -1169,7 +1169,7 @@ export const INITIAL_MEDIA_STORIES: MediaStory[] = [
     editionLabel: 'Invictus 2.0 (2026)',
     category: 'House Spirit',
     houseId: null,
-    imageUrl: null,
+    imageUrl: '/src/assets/images/invictus_editorial_gazette_cutout.png',
     credit: 'Sports Committee Desk',
     consentVerified: true,
     status: 'published',
@@ -1186,16 +1186,62 @@ export const INITIAL_MEDIA_STORIES: MediaStory[] = [
     editionLabel: 'Invictus 2.0 (2026)',
     category: 'Athletics',
     houseId: null,
-    imageUrl: null,
+    imageUrl: '/src/assets/images/invictus_kalpetta_stadium_cutout.png',
     credit: 'Sports Committee Desk',
     consentVerified: true,
     status: 'published',
     isDemo: false,
     publishedAt: '2026-11-22T15:30:00+05:30',
   },
+  {
+    id: 'MEDIA-ARCHIVE-01',
+    title: 'Invictus 1.0 Championship Highlights & Podium Finishes',
+    caption:
+      'Archived photography capturing the dramatic penalty shootouts, relay finishes, and trophy presentation from the inaugural Invictus edition.',
+    collection: 'archive',
+    editionYear: 2025,
+    editionLabel: 'Invictus 1.0 (2025)',
+    category: 'Ceremonies',
+    houseId: 'group-a',
+    imageUrl: '/src/assets/images/invictus_finale_ceremony_cutout.png',
+    credit: 'Archive Committee',
+    consentVerified: true,
+    status: 'published',
+    isDemo: false,
+    publishedAt: '2025-12-10T12:00:00+05:30',
+  },
+  {
+    id: 'MEDIA-ARCHIVE-02',
+    title: 'Track & Field Records Set at Previous Edition',
+    caption:
+      'Historical moments from the sprinting and field events establishing the benchmark standards for Invictus 2.0.',
+    collection: 'archive',
+    editionYear: 2025,
+    editionLabel: 'Invictus 1.0 (2025)',
+    category: 'Athletics',
+    houseId: 'group-c',
+    imageUrl: '/src/assets/images/invictus_card_sprints_1796068012538.jpg',
+    credit: 'Archive Committee',
+    consentVerified: true,
+    status: 'published',
+    isDemo: false,
+    publishedAt: '2025-12-10T14:30:00+05:30',
+  },
 ];
 
-export const INITIAL_ARCHIVE_EDITIONS: ArchiveEditionRecord[] = [];
+export const INITIAL_ARCHIVE_EDITIONS: ArchiveEditionRecord[] = [
+  {
+    id: 'ARCH-2025',
+    editionName: 'Invictus 1.0',
+    year: 2025,
+    championHouse: 'PATRIOT',
+    runnerUpHouse: 'EMIZANO',
+    highlights: 'Inaugural 3-day inter-house sports championship hosted at Kalpetta District Stadium with 24 contested events.',
+    verified: true,
+    status: 'published',
+    isDemo: false,
+  },
+];
 
 export const INITIAL_COMMUNITY_MESSAGES: CommunityMessage[] = [
   {

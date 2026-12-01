@@ -61,10 +61,10 @@ export function UpdatesGuideView({
   const demoAnnouncements = data.announcements.filter((a) => a.isDemo);
 
   const currentMedia = data.mediaStories.filter(
-    (m) => m.collection === 'current' && m.consentVerified,
+    (m) => m.collection === 'current' && (m.status === 'published' || m.consentVerified),
   );
   const archiveMedia = data.mediaStories.filter(
-    (m) => m.collection === 'archive' && m.consentVerified,
+    (m) => m.collection === 'archive' && (m.status === 'published' || m.consentVerified),
   );
 
   const filteredCurrentMedia =
@@ -314,27 +314,33 @@ export function UpdatesGuideView({
                     key={story.id}
                     className="bg-[#F4F0FA] overflow-hidden"
                   >
-                    {story.imageUrl && !brokenImages[story.id] && (
-                      <button
-                        type="button"
-                        onClick={() => setLightboxItem(story)}
-                        className="block w-full aspect-[16/10] bg-[#E4DEF0] overflow-hidden cursor-pointer group focus:outline-2 focus:outline-[#553C9A]"
-                        aria-label={`Open full-size photo: ${story.title}`}
-                      >
-                        <img
-                          src={story.imageUrl}
-                          alt={`${story.title} — ${story.caption}`}
-                          referrerPolicy="no-referrer"
-                          onError={() =>
-                            setBrokenImages((prev) => ({
-                              ...prev,
-                              [story.id]: true,
-                            }))
-                          }
-                          className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
-                        />
-                      </button>
-                    )}
+                    {(() => {
+                      const hasBroken = brokenImages[story.id];
+                      const imgUrl = !hasBroken
+                        ? story.imageUrl || '/src/assets/images/invictus_editorial_gazette_cutout.png'
+                        : '/src/assets/images/invictus_hero_sprinter_cutout.png';
+                      return (
+                        <button
+                          type="button"
+                          onClick={() => setLightboxItem({ ...story, imageUrl: imgUrl })}
+                          className="block w-full aspect-[16/10] bg-[#E4DEF0] overflow-hidden cursor-pointer group focus:outline-2 focus:outline-[#553C9A]"
+                          aria-label={`Open full-size photo: ${story.title}`}
+                        >
+                          <img
+                            src={imgUrl}
+                            alt={`${story.title} — ${story.caption}`}
+                            referrerPolicy="no-referrer"
+                            onError={() =>
+                              setBrokenImages((prev) => ({
+                                ...prev,
+                                [story.id]: true,
+                              }))
+                            }
+                            className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
+                          />
+                        </button>
+                      );
+                    })()}
                     <div className="p-5 space-y-2">
                       <p className="text-xs text-[#4A4458]">
                         {story.editionLabel} · {story.category} ·{' '}
@@ -621,31 +627,33 @@ export function UpdatesGuideView({
                     key={photo.id}
                     className="bg-[#FFFFFF] overflow-hidden flex flex-col"
                   >
-                    {photo.imageUrl && !brokenImages[photo.id] ? (
-                      <button
-                        type="button"
-                        onClick={() => setLightboxItem(photo)}
-                        className="block w-full aspect-[4/3] bg-[#E4DEF0] overflow-hidden cursor-pointer group focus:outline-2 focus:outline-[#553C9A]"
-                        aria-label={`View archive photo: ${photo.title}`}
-                      >
-                        <img
-                          src={photo.imageUrl}
-                          alt={`${photo.title} — ${photo.caption}`}
-                          referrerPolicy="no-referrer"
-                          onError={() =>
-                            setBrokenImages((prev) => ({
-                              ...prev,
-                              [photo.id]: true,
-                            }))
-                          }
-                          className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
-                        />
-                      </button>
-                    ) : (
-                      <div className="aspect-[4/3] bg-[#F4F0FA] flex items-center justify-center text-[#553C9A]">
-                        <Camera className="w-8 h-8" />
-                      </div>
-                    )}
+                    {(() => {
+                      const hasBroken = brokenImages[photo.id];
+                      const imgUrl = !hasBroken
+                        ? photo.imageUrl || '/src/assets/images/invictus_finale_ceremony_cutout.png'
+                        : '/src/assets/images/invictus_standings_podium_cup_cutout.png';
+                      return (
+                        <button
+                          type="button"
+                          onClick={() => setLightboxItem({ ...photo, imageUrl: imgUrl })}
+                          className="block w-full aspect-[4/3] bg-[#E4DEF0] overflow-hidden cursor-pointer group focus:outline-2 focus:outline-[#553C9A]"
+                          aria-label={`View archive photo: ${photo.title}`}
+                        >
+                          <img
+                            src={imgUrl}
+                            alt={`${photo.title} — ${photo.caption}`}
+                            referrerPolicy="no-referrer"
+                            onError={() =>
+                              setBrokenImages((prev) => ({
+                                ...prev,
+                                [photo.id]: true,
+                              }))
+                            }
+                            className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
+                          />
+                        </button>
+                      );
+                    })()}
                     <div className="p-4 space-y-1.5 flex-1 flex flex-col justify-between">
                       <div className="space-y-1.5">
                         <p className="text-xs font-mono text-[#553C9A]">

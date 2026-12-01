@@ -14,6 +14,13 @@ async function startServer() {
   app.disable('x-powered-by');
   app.use(express.json({ limit: '8mb' }));
 
+  // Serve uploaded media files statically
+  const uploadsDir = path.resolve(process.cwd(), 'data', 'uploads');
+  if (!fs.existsSync(uploadsDir)) {
+    fs.mkdirSync(uploadsDir, { recursive: true });
+  }
+  app.use('/api/uploads', express.static(uploadsDir));
+
   // Mount REST API
   app.use('/api', buildApiRouter());
 
